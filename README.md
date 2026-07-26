@@ -1,5 +1,7 @@
 # FIRE kalkulačka
 
+https://petrdoubek.github.io/fire-kalkulacka/
+
 Investiční / důchodová kalkulačka s **Monte Carlo** simulací. Jeden soubor
 `index.html`, čistý JavaScript, žádný build. Dvojklik = běží, funguje offline.
 
